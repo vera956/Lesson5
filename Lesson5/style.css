@@ -1,0 +1,23 @@
+.block{
+    width: 700px;
+    height: 600px;
+    background-color: red; 
+    padding-right: 350px; 
+    padding-left: 350px; 
+    box-sizing: border-box; 
+}
+
+.block1{
+    width: 500px;
+    height: 500px;
+    background-color: violet;
+    border-radius: 250px;
+}
+
+.block2{
+    /*    без - display: flex;  нету работы */
+    display: flex; 
+    justify-content: right; 
+    align-items: right; 
+}
+
